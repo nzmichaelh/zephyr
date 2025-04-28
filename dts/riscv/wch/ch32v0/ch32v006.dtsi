@@ -71,6 +71,11 @@
 				#pwm-cells = <3>;
 				status = "disabled";
 			};
+
+			counter {
+				compatible = "wch,gptm-counter";
+				status = "disabled";
+			};
 		};
 
 		iwdg: watchdog@40003000 {
@@ -190,6 +195,11 @@
 				compatible = "wch,adtm-pwm";
 				pwm-controller;
 				#pwm-cells = <3>;
+				status = "disabled";
+			};
+
+			counter {
+				compatible = "wch,adtm-counter";
 				status = "disabled";
 			};
 		};

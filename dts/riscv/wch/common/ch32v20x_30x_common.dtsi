@@ -74,6 +74,11 @@
 				#pwm-cells = <3>;
 				status = "disabled";
 			};
+
+			counter {
+				compatible = "wch,gptm-counter";
+				status = "disabled";
+			};
 		};
 
 		tim3: counter@40000400 {
@@ -93,6 +98,11 @@
 				#pwm-cells = <3>;
 				status = "disabled";
 			};
+
+			counter {
+				compatible = "wch,gptm-counter";
+				status = "disabled";
+			};
 		};
 
 		tim4: counter@40000800 {
@@ -110,6 +120,11 @@
 				compatible = "wch,gptm-pwm";
 				pwm-controller;
 				#pwm-cells = <3>;
+				status = "disabled";
+			};
+
+			counter {
+				compatible = "wch,gptm-counter";
 				status = "disabled";
 			};
 		};
@@ -210,6 +225,11 @@
 				compatible = "wch,adtm-pwm";
 				pwm-controller;
 				#pwm-cells = <3>;
+				status = "disabled";
+			};
+
+			counter {
+				compatible = "wch,adtm-counter";
 				status = "disabled";
 			};
 		};
