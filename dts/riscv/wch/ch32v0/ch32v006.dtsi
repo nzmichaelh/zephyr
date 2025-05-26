@@ -202,6 +202,8 @@
 			interrupts = <33>;
 			#address-cells = <1>;
 			#size-cells = <0>;
+			dmas = <&dma1 2>, <&dma1 1>;
+			dma-names = "tx", "rx";
 			status = "disabled";
 		};
 
