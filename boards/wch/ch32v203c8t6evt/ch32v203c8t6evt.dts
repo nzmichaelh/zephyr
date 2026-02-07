@@ -58,3 +58,7 @@
 	pinctrl-names = "default";
 	status = "okay";
 };
+
+&usb0 {
+	status = "okay";
+};
