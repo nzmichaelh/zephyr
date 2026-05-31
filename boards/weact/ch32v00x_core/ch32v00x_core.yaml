@@ -13,7 +13,9 @@ supported:
   - dma
   - gpio
   - hwinfo
+  - i2c
   - pwm
+  - spi
   - uart
   - watchdog
 vendor: weact
