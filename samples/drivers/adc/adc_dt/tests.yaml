@@ -4,7 +4,8 @@ common:
   tags:
     - adc
   filter: dt_node_has_prop("/zephyr,user","io-channels")
-
+  min_ram: 2
+  min_flash: 16
 tests:
   sample.drivers.adc.adc_dt:
     depends_on:
@@ -79,6 +80,8 @@ tests:
       - kit_psc3m5_evk/psc3m5fds2afq1
       - flipper_zero
       - mimxrt2660_evk/mimxrt2663/cm85
+      - ch32v003evt
+      - ch32v006evt
     integration_platforms:
       - nucleo_l073rz
       - nrf52840dk/nrf52840
