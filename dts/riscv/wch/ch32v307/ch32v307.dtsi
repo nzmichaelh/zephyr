@@ -150,7 +150,7 @@
 			compatible = "wch,usbfs";
 			reg = <0x50000000 92>;
 			clocks = <&rcc CH32V20X_V30X_CLOCK_OTG_FS>;
-			num-bidir-endpoints = <16>;
+			num-bidir-endpoints = <8>;
 			maximum-speed = "full-speed";
 			interrupt-parent = <&pfic>;
 			interrupts = <83>;

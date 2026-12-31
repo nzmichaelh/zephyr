@@ -7,6 +7,21 @@
 #include <wch/qingke-v4b.dtsi>
 #include <wch/common/ch32v20x_30x_common.dtsi>
 
+/ {
+	soc {
+		usb0: usb@50000000 {
+			compatible = "wch,usbfs";
+			reg = <0x50000000 92>;
+			clocks = <&rcc CH32H41x_CLOCK_OTG_FS>;
+			num-bidir-endpoints = <8>;
+			maximum-speed = "full-speed";
+			interrupt-parent = <&pfic>;
+			interrupts = <83>;
+			status = "disabled";
+		};
+	};
+};
+
 &pll {
 	mul = <18>;
 };
