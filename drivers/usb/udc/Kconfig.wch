@@ -28,3 +28,25 @@ config UDC_WCH_MAX_QMESSAGES
 	default 8
 	help
 	  Maximum number of messages for handling of WCH USBD ISR events.
+
+config UDC_WCH_USBD
+	bool "WCH USBD USB device controller driver"
+	default y
+	depends on DT_HAS_WCH_USBD_ENABLED
+	depends on GPIO
+	help
+	  WCH USBD full-speed USB device controller driver.
+
+config UDC_WCH_USBD_STACK_SIZE
+	int "WCH USBD UDC driver internal thread stack size"
+	depends on UDC_WCH_USBD
+	default 512
+	help
+	  WCH USBD UDC driver internal thread stack size.
+
+config UDC_WCH_USBD_THREAD_PRIORITY
+	int "WCH USBD UDC driver thread priority"
+	depends on UDC_WCH_USBD
+	default 8
+	help
+	  WCH USBD UDC driver thread priority.
