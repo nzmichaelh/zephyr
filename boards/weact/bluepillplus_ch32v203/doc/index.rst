@@ -42,6 +42,12 @@ Button
 
 * SW0 = User Button
 
+USB
+---
+
+The USB-C connector is connected to PA11 (USB_DN) and PA12 (USB_DP), which use
+the CH32V203 USBD controller.
+
 Programming and Debugging
 *************************
 
