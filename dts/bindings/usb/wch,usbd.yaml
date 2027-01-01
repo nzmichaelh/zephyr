@@ -1,0 +1,8 @@
+# Copyright The Zephyr Project Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+description: WCH USBD full-speed USB device controller
+
+compatible: "wch,usbd"
+
+include: usb-ep.yaml
